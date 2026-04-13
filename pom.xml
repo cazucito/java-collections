@@ -19,7 +19,7 @@
 
     <!-- Dependencias -->
     <junit.version>5.11.4</junit.version>
-    <cucumber.version>7.20.1</cucumber.version>
+    <cucumber.version>7.34.3</cucumber.version>
     <assertj.version>3.27.7</assertj.version>
 
     <!-- Plugins de calidad -->
