@@ -19,12 +19,12 @@
 
     <!-- Dependencias -->
     <junit.version>5.11.4</junit.version>
-    <cucumber.version>7.20.1</cucumber.version>
+    <cucumber.version>7.34.3</cucumber.version>
     <assertj.version>3.27.7</assertj.version>
 
     <!-- Plugins de calidad -->
     <checkstyle.version>3.6.0</checkstyle.version>
-    <spotbugs.version>4.9.8.3</spotbugs.version>
+    <spotbugs.version>4.10.2.0</spotbugs.version>
     <spotless.version>2.43.0</spotless.version>
     <jacoco.version>0.8.14</jacoco.version>
   </properties>
@@ -42,7 +42,7 @@
       <dependency>
         <groupId>commons-io</groupId>
         <artifactId>commons-io</artifactId>
-        <version>2.21.0</version>
+        <version>2.22.0</version>
       </dependency>
       <!-- Alinear todas las dependencias de JUnit Platform -->
       <dependency>
@@ -134,7 +134,7 @@
     <dependency>
       <groupId>com.github.spotbugs</groupId>
       <artifactId>spotbugs-annotations</artifactId>
-      <version>4.9.8</version>
+      <version>4.10.2</version>
       <scope>provided</scope>
     </dependency>
   </dependencies>
